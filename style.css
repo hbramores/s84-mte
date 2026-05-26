@@ -1,0 +1,445 @@
+body{
+	background-color: #FFFCF5;
+	font-family: 'Lato', sans-serif;
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #ef6d92;
+}
+.navbar{
+	background-color:  #ef6d92 ;
+	font-family: Playfair Display;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+}
+
+.brand-logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.footer {
+  background: #FEF7C5;
+  color: #2b2b2b;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #2b2b2b;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.footer-brand {
+  font-weight: bold;
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+}
+.btn-pink {
+  background-color: #e8a6b8;
+  color: white;
+  border-radius: 50px;
+  padding: 10px 22px;
+}
+
+.btn-pink:hover {
+  background-color: #d88aa0;
+  color: white;
+}
+
+.btn-outline-dark {
+  border-radius: 50px;
+  padding: 10px 22px;
+}
+#home {
+  display: flex;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #ffe8e8,
+    #ffffe8,
+    #ffe8e8
+  );
+}
+.hero-img{
+  width: 400px;
+  height: 500px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.hero-img:hover{
+  transform: translateY(-5px);
+}
+.card-title {
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-bottom: 8px;
+}
+.card-text {
+  color: #777;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.btn{
+  background-color:  #ef6d92;
+  border-radius: 20px;
+}
+.collage-img{
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: 0.3s ease;
+}
+
+.collage-img:hover{
+  transform: scale(1.02);
+}
+
+.big-img{
+  height: 420px;
+}
+
+.small-img{
+  height: 200px;
+}
+
+.wide-img{
+  height: 220px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px){
+
+  .big-img,
+  .small-img,
+  .wide-img{
+    height: 250px;
+  }
+
+}
+.feature-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  color: #B364A7;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+.feature-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+.offer{
+  width: 18rem;
+}
+.product-card{
+  border: none;
+  border-radius: 25px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  max-width: 320px;
+}
+
+/* hover floating effect */
+.product-card:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+/* image styling */
+.product-card img{
+  height: 200px;
+  object-fit: cover;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* body spacing */
+.product-card .card-body{
+  padding: 18px;
+  text-align: center;
+}
+
+/* title */
+.product-card .card-title{
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* text */
+.product-card .card-text{
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* cute button */
+.product-card .btn{
+  margin-top: 10px;
+  background: linear-gradient(135deg, #ff8fb1, #ffb6c1);
+  border: none;
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  transition: 0.3s ease;
+}
+
+.product-card .btn:hover{
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.roadmap-section{
+  background: linear-gradient(135deg, #fff0f6, #f3e8ff);
+}
+/* container look */
+.roadmap-list{
+  position: relative;
+  padding-left: 30px;
+}
+
+/* vertical line */
+.roadmap-list::before{
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(#ff8fb1, #ffd1dc);
+}
+
+/* each item card */
+.roadmap-item{
+  position: relative;
+  background: #fff;
+  padding: 10px 10px 10px 15px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+/* hover effect */
+.roadmap-item:hover{
+  transform: translateX(8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* step label */
+.step{
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #ff8fb1, #ffb6c1);
+  padding: 4px 10px;
+  border-radius: 50px;
+  margin-bottom: 8px;
+}
+
+/* title */
+.roadmap-item h4{
+  margin: 8px 0 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* text */
+.roadmap-item p{
+  margin: 0;
+  color: #777;
+  font-size: 0.9rem;
+}
+.img-roadmap{
+  width: 100%;
+  height: 300px;   /* change this to your desired size */
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+.about-card {
+  padding: 30px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+}
+
+.about-card h3 {
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #333;
+}
+
+.about-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Vision theme */
+.vision {
+  background: linear-gradient(135deg, #ffe4ec, #fff7fb);
+}
+
+/* Mission theme */
+.mission {
+  background: linear-gradient(135deg, #e8f0ff, #fff7fb);
+}
+.socials a{
+  color: black;
+  text-decoration: none;
+}/* MAIN CARD WRAPPER */
+.card {
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #fff7fb, #fdfdfd);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* CONTACT TITLE AREA */
+#contact h1 {
+  font-weight: 700;
+  color: #333;
+  font-size: 2.2rem;
+}
+
+#contact p {
+  color: #777;
+  font-size: 1rem;
+}
+
+/* CONTACT INFO BOX */
+.contact-card {
+  padding: 25px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+}
+
+/* hover effect */
+.contact-card:hover {
+  transform: translateY(-5px);
+}
+
+/* TEXT STYLE */
+.contact-card p {
+  margin-bottom: 10px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* SOCIAL LINKS */
+.socials a {
+  text-decoration: none;
+  color: #d46a92;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.socials a:hover {
+  color: #bf5b81;
+  text-decoration: underline;
+}
+
+/* OPTIONAL ICON STYLE FEEL */
+.contact-card strong {
+  color: #333;
+}
+
+/* SMALL LAYOUT IMPROVEMENT */
+.contact-card p strong {
+  display: inline-block;
+  min-width: 70px;
+}/* MAIN CARD */
+.contact-card {
+  background: linear-gradient(135deg, #fff7fb, #ffffff);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+}
+
+/* TITLE */
+.contact-card h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.contact-card p {
+  color: #777;
+}
+
+/* EACH ITEM */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  transition: 0.2s ease;
+}
+
+.contact-item:hover {
+  transform: translateX(5px);
+}
+
+/* ICON */
+.icon {
+  font-size: 1.5rem;
+  background: #ffe4ec;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+/* TEXT */
+.info h5 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.info p {
+  margin: 0;
+  color: #666;
+  font-size: 0.95rem;
+}
